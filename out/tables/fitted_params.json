@@ -1,0 +1,46 @@
+{
+  "scan": {
+    "slope": 0.08921466879015352,
+    "intercept": 747.2041053446944
+  },
+  "tuple_scan": {
+    "slope": 32.921902400883376,
+    "intercept": -1491.0096824166508
+  },
+  "binsearch_log2": {
+    "coef": 17.47335565476191,
+    "intercept": -58.32577380952399
+  },
+  "keyscan": {
+    "slope": 28.939285008699937,
+    "intercept": -2825.44384198296
+  },
+  "kwic_touch": {
+    "slope": 40.74078826136288,
+    "intercept": -40.06031128404509
+  },
+  "trie_walk": {
+    "slope": 33.60100909090909,
+    "intercept": 111.58505959595954
+  },
+  "primitives": {
+    "dict_get": {
+      "per_get": 45.88330078125
+    }
+  },
+  "overhead_ns": {
+    "hash": {
+      "point": 83.6875,
+      "kwic": 83.6875
+    },
+    "hash_sorted_keys": {
+      "point": 83.7915,
+      "kwic": 83.7915
+    },
+    "trie": {
+      "point": 455.9165,
+      "prefix": 224.2915,
+      "kwic": 455.9165
+    }
+  }
+}
